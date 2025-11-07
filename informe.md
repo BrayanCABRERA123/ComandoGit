@@ -201,3 +201,14 @@ Luego ejecutamos el comando **git add .** para guardar los cambios, y luego le a
 ****
 El siguiente comando sirve para eliminar ramas, debe especificar la rama que quieres eliminar. **git branch -d login** en este caso quiero eliminar la ramma login.
 
+
+****
+Ahora seguimos para subir un proyecto o archivo al gitHub
+1. Creamos un repositorio en GitHub
+2. Luego creamos una rama **git branch -M main**
+![alt text](image-47.png)
+3. Le agregamos una foto con el siguiente comando **git commit -M "comandos git"**
+![alt text](image-48.png)
+4. Guardamos nuestros archivos con el siguiente comando **git add .**
+5. Le agregamos el link del repositorio  donde vamos a subir los archivos **git remote add origin https://github.com/BrayanCABRERA123/ComandoGit.git**
+6. Por utlimo lo subimos al repositorio con el siguiente comando: **git push -u origin main**
